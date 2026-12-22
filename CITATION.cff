@@ -1,0 +1,113 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite the corresponding paper below.
+type: software
+title: royal-chaos
+repository-code: https://github.com/ASSERT-KTH/royal-chaos
+authors:
+- family-names: Zhang
+  given-names: Long
+- family-names: Morin
+  given-names: Brice
+- family-names: Haller
+  given-names: Philipp
+- family-names: Baudry
+  given-names: Benoit
+- family-names: Monperrus
+  given-names: Martin
+preferred-citation:
+  type: article
+  title: A Chaos Engineering System for Live Analysis and Falsification of Exception-handling in the JVM
+  authors:
+  - family-names: Zhang
+    given-names: Long
+  - family-names: Morin
+    given-names: Brice
+  - family-names: Haller
+    given-names: Philipp
+  - family-names: Baudry
+    given-names: Benoit
+  - family-names: Monperrus
+    given-names: Martin
+  year: 2021
+  journal: IEEE Transactions on Software Engineering
+  doi: 10.1109/TSE.2019.2954871
+  url: https://arxiv.org/abs/1805.05246
+  identifiers:
+  - type: other
+    value: arXiv:1805.05246
+  repository-code: https://github.com/ASSERT-KTH/royal-chaos/tree/master/chaosmachine
+references:
+- type: article
+  title: Chaos Engineering of Ethereum Blockchain Clients
+  authors:
+  - family-names: Zhang
+    given-names: Long
+  - family-names: Ron
+    given-names: Javier
+  - family-names: Baudry
+    given-names: Benoit
+  - family-names: Monperrus
+    given-names: Martin
+  year: 2023
+  journal: Distributed Ledger Technologies
+  doi: 10.1145/3611649
+  url: https://arxiv.org/abs/2111.00221
+  identifiers:
+  - type: other
+    value: arXiv:2111.00221
+  repository-code: https://github.com/ASSERT-KTH/royal-chaos/tree/master/chaoseth
+- type: article
+  title: Maximizing Error Injection Realism for Chaos Engineering with System Calls
+  authors:
+  - family-names: Zhang
+    given-names: Long
+  - family-names: Morin
+    given-names: Brice
+  - family-names: Baudry
+    given-names: Benoit
+  - family-names: Monperrus
+    given-names: Martin
+  year: 2022
+  journal: IEEE Transactions on Dependable and Secure Computing
+  doi: 10.1109/TDSC.2021.3069715
+  url: https://arxiv.org/abs/2006.04444
+  identifiers:
+  - type: other
+    value: arXiv:2006.04444
+  repository-code: https://github.com/ASSERT-KTH/royal-chaos/tree/master/phoebe
+- type: article
+  title: Observability and Chaos Engineering on System Calls for Containerized Applications in Docker
+  authors:
+  - family-names: Simonsson
+    given-names: Jesper
+  - family-names: Zhang
+    given-names: Long
+  - family-names: Morin
+    given-names: Brice
+  - family-names: Baudry
+    given-names: Benoit
+  - family-names: Monperrus
+    given-names: Martin
+  year: 2021
+  journal: Future Generation Computer Systems
+  doi: 10.1016/j.future.2021.04.001
+  url: https://arxiv.org/abs/1907.13039
+  identifiers:
+  - type: other
+    value: arXiv:1907.13039
+  repository-code: https://github.com/ASSERT-KTH/royal-chaos/tree/master/chaosorca
+- type: conference-paper
+  title: 'TripleAgent: Monitoring, Perturbation and Failure-Obliviousness for Automated Resilience Improvement in Java Applications'
+  authors:
+  - family-names: Zhang
+    given-names: Long
+  - family-names: Monperrus
+    given-names: Martin
+  year: 2019
+  collection-title: Proceedings - International Symposium on Software Reliability Engineering, ISSRE
+  doi: 10.1109/ISSRE.2019.00021
+  url: https://arxiv.org/abs/1812.10706
+  identifiers:
+  - type: other
+    value: arXiv:1812.10706
+  repository-code: https://github.com/ASSERT-KTH/royal-chaos/tree/master/tripleagent
